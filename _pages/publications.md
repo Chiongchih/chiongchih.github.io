@@ -22,6 +22,10 @@ toc: true
   **Changzhi Wang**, David Mantilla-Calderon, Yanghui Xiong, Mohsen Alkahtani, Yasir M Bashawri, Hamed Al Qarni, Pei-Ying Hong.<br>
   *Environmental Science and Technology*, 56: 21, 15007-15018, 2022. **[IF: 11.3]**
 
+- **Culture-assisted long-read genomics reveals mobile beta-lactamase architectures and viable bacterial carriers in aircraft sewage**<br>
+  **Changzhi Wang**, Manal Shaabad, Ashraf Dallol, Sharif Hala, Pei-Ying Hong.<br>
+  *Biocontaminant*, 26: 12, 2026. **[IF: 10.2]**
+  
 - **Genome-resolved metagenomics and antibiotic resistance genes analysis in reclaimed water distribution systems.**<br>
   **Changzhi Wang**, Pei-Ying Hong.<br>
   *Water*, 12(21), 2020. **[IF: 3.3]**
