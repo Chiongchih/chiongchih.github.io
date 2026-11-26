@@ -74,3 +74,11 @@ Grants and Awards
 + **Master full scholarship** KAUST, August 2018 – June 2020, Saudi Arabia 
 + **Best Poster Award** MEWE2021, October 2021, Netherland
 + **Outstanding Student Award** SUSTech, 2018, China
+
+Misc
+======
++ **Peer review statement:** I am pleased to review manuscripts in my research field and aim to complete each review within two weeks. I apply the same high standards to every manuscript to help it reach its full potential. However, I do not expect authors to adopt every suggestion I make, and I leave the final judgment to the handling editor.
+
++ **Academic collaboration:** I welcome collaboration and scientific discussion, particularly where my experience in AI for wastewater surveillance, environmental bioinformatics, metagenomics, and antimicrobial resistance can contribute to the project. I commit sufficient time and effort to every collaboration I join. When I contribute substantially to the study concept, implementation or analysis, and manuscript writing, I expect co-first authorship; otherwise, I am comfortable with an authorship position that appropriately reflects my contribution.
+
++ **More about me:** I like cats, new technology and sports—especially tennis. I have worked and lived in China, Singapore, Saudi Arabia, Canada and the United States, and I hope to continue experiencing different places through the everyday lives of local communities. I enjoy adventure, challenge, and making the most of life.
