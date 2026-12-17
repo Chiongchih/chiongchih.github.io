@@ -61,6 +61,7 @@ Academic service
 
 Teaching and Mentorship experiences
 ======
++ **Mentor** NTU URECA Programme (2026–2027)
 + **Mentor** Bioscience Master Program (KAUST, 2025)
 + **Lecturer** EnSE314-Public Health Microbiology II (KAUST, 2023 Spring, 2025 Fall)
 + **Research supervisor** KAUST WISE internship (KAUST, 2025 Summer)
@@ -69,13 +70,14 @@ Teaching and Mentorship experiences
 
 Grants and Awards
 ======
++ **ES&T Excellence in Review Award** American Chemical Society, 2026, United States
 + **ES&T Excellence in Review Award** American Chemical Society, 2025, United States
 + **Saudi NIH Research Grant** 500,000 SAR Saudi National Institute of Health, May 2025 – May 2026, Saudi Arabia
 + **Ph.D. Progression Award** KAUST, October 2022 – June 2025, Saudi Arabia 
 + **Ph.D. full scholarship** KAUST, June 2020 – June 2025, Saudi Arabia
-+ **BESE Dean’s Award** BESE, KAUST, December 2022, Saudi Arabia 
-+ **Master full scholarship** KAUST, August 2018 – June 2020, Saudi Arabia 
++ **BESE Dean’s Award** BESE, KAUST, December 2022, Saudi Arabia
 + **Best Poster Award** MEWE2021, October 2021, Netherland
++ **Master full scholarship** KAUST, August 2018 – June 2020, Saudi Arabia 
 + **Outstanding Student Award** SUSTech, 2018, China
 
 Misc
