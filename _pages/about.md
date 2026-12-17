@@ -39,6 +39,9 @@ Work Experience
   
 Academic service
 ======
+* **Editorial Service**
+  * Young Editorial Board Member, *Biocontaminant* (2027–present)
+    
 * **Conference Service**
   * Session Co-Chair, EDAR8, 6 August 2026  
     Session S4.2A: Environmental Engineering, Diagnostics and Devices
